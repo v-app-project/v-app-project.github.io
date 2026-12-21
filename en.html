@@ -86,6 +86,7 @@ details p{color:var(--dim);margin:10px 0 0}
 .steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.steps.s4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps.s4{grid-template-columns:minmax(0,1fr)}}
 .join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
+.flead{font:600 clamp(22px,2.6vw,30px)/1.4 "Noto Sans JP",sans-serif;margin:0 0 8px}.ftag{font:500 13px Lexend,sans-serif;letter-spacing:.16em;color:var(--glow);margin:0 0 18px}.steps .st{display:inline-block;font-size:12px;font-weight:500;padding:1px 9px;border:1px solid var(--line);border-radius:99px;color:var(--glow);margin-left:8px;vertical-align:2px}.steps ul{margin:10px 0 0;padding-left:1.2em;color:var(--dim);font-size:15px}.steps h4{font-size:14px;margin:18px 0 0}
 </style>
 </head>
 <body>
@@ -94,7 +95,7 @@ details p{color:var(--dim);margin:10px 0 0}
 <header class="hero"><div class="w">
 <div>
 <h1>V-APP</h1>
-<p class="tag">RENAISSANCE x INFINITE POSSIBILITIES</p>
+<p class="tag">RENAISSANCE × INFINITE POSSIBILITIES</p>
 <p class="lead">Your car, high-tech again.<br>Powered by software.</p>
 <p>V-APP is a free gauge app you install on App Garage-equipped infotainment, mainly on the Nissan Skyline V37 and INFINITI Q50 and Q60. Pick 5 of 15 readouts, including RPM, power, G-force and hybrid battery charge (SOC), and build the gauge cluster you want. No OBD-II dongle needed. You install it from a FAT32-formatted USB-A drive.</p>
 <a class="btn" href="#start">Get started</a><a class="btn g" href="#demo">Watch the demo</a>
@@ -167,11 +168,13 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="future"><div class="w">
 <h2>Roadmap</h2>
-<p class="sub">After gauges, we want to make the factory infotainment itself more useful. Here's what we're working on.</p>
+<p class="flead">Your car's potential is infinite.</p>
+<p class="ftag">RENAISSANCE × INFINITE POSSIBILITIES</p>
+<p class="sub">We're bringing back the features that connect your car, the internet and you, and delivering services and apps on top. Together, let's make every day with your car more fun and colorful.</p>
 <div class="steps">
-<div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS</b><p>Bring back the experience of information arriving in your infotainment, by connecting the discontinued CARWINGS online service to the community-run OpenCARWINGS.</p><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">About OpenCARWINGS</a></p></div>
-<div><b>V-APP for Android / iOS</b><p>V-APP for Android / iOS talks to your car and brings your data to life, with community rankings, convoy drives with friends and weekly missions that add color to life with your Skyline. iOS connects to the car over USB, Android over Bluetooth.</p></div>
-<div><b>Android Auto Kit</b><p>Get Android Auto up and running easily, with no need to remove any interior panels.</p></div>
+<div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS<span class="st">In development</span></b><p>We connect the discontinued CARWINGS service to the community-run OpenCARWINGS, so content reaches your navigation again.</p><ul><li>Content for V-APP supported cars</li><li>Smartphone app integration</li></ul><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">About OpenCARWINGS</a></p></div>
+<div><b>V-APP for Android / iOS<span class="st">In development</span></b><p>Look back on your car life, anytime, anywhere.</p><h4>With in-car V-APP</h4><ul><li>Live vehicle data</li><li>Drive logs</li><li>Automatic refuel detection</li></ul><p style="margin-top:8px">iOS connects over USB, Android over Bluetooth.</p><h4>Original content</h4><ul><li>Rankings</li><li>Convoy drives</li><li>Missions</li><li>And more to come</li></ul><p style="margin-top:8px">Support for cars beyond V-APP is planned.</p></div>
+<div><b>Android Auto Kit<span class="st">Researching</span></b><p>A compact kit that shows Android Auto on your factory screen, without removing any interior panels.</p></div>
 </div>
 </div></section>
 
@@ -180,7 +183,7 @@ details p{color:var(--dim);margin:10px 0 0}
 <details><summary>Does it cost anything?</summary><p>No. The gauges and logging are free. Development is backed by supporters who chip in with optional tips.</p></details>
 <details><summary>Can it harm my car?</summary><p>The public version only reads the signals your car already broadcasts, to display and log them. It does not change any car settings or software. Changing gauges and settings is only possible while stopped.</p></details>
 <details><summary>Are the numbers accurate?</summary><p>Values the car sends are shown as they are. Calculated values, such as boost, carry an "EST" mark so you can tell them apart from measured ones.</p></details>
-<details><summary>Does it record my location?</summary><p>No. Logs contain no location data.</p></details>
+<details><summary>Does it record my location?</summary><p>No. The in-car app's logs contain no location data.</p></details>
 <details><summary>Does it work outside Japan?</summary><p>Yes. It runs on App Garage-equipped INFINITI Q50 and Q60 cars, and support is available in English. Owners in China join through a WeChat group.</p></details>
 </div></section>
 

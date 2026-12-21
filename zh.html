@@ -86,6 +86,7 @@ details p{color:var(--dim);margin:10px 0 0}
 .steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.steps.s4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps.s4{grid-template-columns:minmax(0,1fr)}}
 .join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
+.flead{font:600 clamp(22px,2.6vw,30px)/1.4 "Noto Sans JP",sans-serif;margin:0 0 8px}.ftag{font:500 13px Lexend,sans-serif;letter-spacing:.16em;color:var(--glow);margin:0 0 18px}.steps .st{display:inline-block;font-size:12px;font-weight:500;padding:1px 9px;border:1px solid var(--line);border-radius:99px;color:var(--glow);margin-left:8px;vertical-align:2px}.steps ul{margin:10px 0 0;padding-left:1.2em;color:var(--dim);font-size:15px}.steps h4{font-size:14px;margin:18px 0 0}
 </style>
 </head>
 <body>
@@ -94,7 +95,7 @@ details p{color:var(--dim);margin:10px 0 0}
 <header class="hero"><div class="w">
 <div>
 <h1>V-APP</h1>
-<p class="tag">RENAISSANCE x INFINITE POSSIBILITIES</p>
+<p class="tag">RENAISSANCE × INFINITE POSSIBILITIES</p>
 <p class="lead">用软件的力量，<br>让你的爱车重回高科技。</p>
 <p>V-APP 是一款免费的仪表应用，可安装在支持 App Garage 的原厂车机上，主要面向日产 Skyline V37 与英菲尼迪 Q50、Q60。你可以从转速、功率、G 值、电池电量（SOC）等 15 种数据中选择 5 个来显示，打造属于你的仪表。无需 OBD-II 设备，使用 FAT32 格式的 USB-A U 盘即可安装。</p>
 <a class="btn" href="#start">开始使用</a><a class="btn g" href="#demo">观看演示</a>
@@ -167,11 +168,13 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="future"><div class="w">
 <h2>未来计划</h2>
-<p class="sub">仪表之后，我们希望让原厂车机本身更好用。以下是正在推进的构想。</p>
+<p class="flead">您的爱车，潜力无限。</p>
+<p class="ftag">RENAISSANCE × INFINITE POSSIBILITIES</p>
+<p class="sub">我们将重新激活连接车辆、互联网与您的功能，并提供多样的服务与应用。汇聚大家的力量，让您的每一天更有趣、更多彩。</p>
 <div class="steps">
-<div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>与 OpenCARWINGS 联动</b><p>将已停止服务的原厂联网功能 CARWINGS，与爱好者运营的 OpenCARWINGS 连接起来，重现信息推送到车机的体验。</p><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">关于 OpenCARWINGS</a></p></div>
-<div><b>V-APP for Android / iOS</b><p>V-APP for Android / iOS 通过与车辆通信，以多种数据的可视化为核心，借助社区排行榜、与车友同行的车队功能和每周任务，为有 Skyline 相伴的生活增添色彩。iOS 通过 USB、Android 通过蓝牙与车辆连接。</p></div>
-<div><b>Android Auto 套件</b><p>无需拆卸内饰，即可轻松使用 Android Auto。</p></div>
+<div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS<span class="st">开发中</span></b><p>将已停止服务的原厂联网功能 CARWINGS 与爱好者运营的 OpenCARWINGS 连接，重现内容推送到导航的体验。</p><ul><li>面向 V-APP 支持车型的内容推送</li><li>与手机应用联动</li></ul><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">关于 OpenCARWINGS</a></p></div>
+<div><b>V-APP for Android / iOS<span class="st">开发中</span></b><p>随时随地，回顾您的用车生活。</p><h4>与车载 V-APP 联动</h4><ul><li>显示车辆信号</li><li>行车记录</li><li>自动加油检测</li></ul><p style="margin-top:8px">iOS 通过 USB、Android 通过蓝牙与车辆连接。</p><h4>原创内容</h4><ul><li>排行榜</li><li>车队同行</li><li>每周任务</li><li>更多内容陆续推出</li></ul><p style="margin-top:8px">今后还将扩展到 V-APP 支持车型以外的车辆。</p></div>
+<div><b>Android Auto 套件<span class="st">研究中</span></b><p>无需拆卸内饰，即可在原厂导航上显示 Android Auto 的小型套件。</p></div>
 </div>
 </div></section>
 
@@ -180,7 +183,7 @@ details p{color:var(--dim);margin:10px 0 0}
 <details><summary>需要付费吗？</summary><p>不需要。仪表和记录功能都是免费的。开发由自愿打赏的支持者们支撑。</p></details>
 <details><summary>会对车辆造成影响吗？</summary><p>公开版只读取车辆本身发出的信号进行显示和记录，不会修改车辆的设置或程序。切换仪表和设置只能在停车时进行。</p></details>
 <details><summary>显示的数值准确吗？</summary><p>车辆发送的数值会原样显示。增压等通过计算得出的数值会标注“EST”，与实测值区分。</p></details>
-<details><summary>会记录位置信息吗？</summary><p>不会。记录中不包含位置信息。</p></details>
+<details><summary>会记录位置信息吗？</summary><p>不会。车载版的记录中不包含位置信息。</p></details>
 <details><summary>在中国可以使用吗？</summary><p>可以。已在中国的 Q50 2.0t 和 3.7 实车上确认运行。中国用户请通过微信群参与。</p></details>
 </div></section>
 

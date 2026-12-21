@@ -86,6 +86,7 @@ details p{color:var(--dim);margin:10px 0 0}
 .steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.steps.s4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps.s4{grid-template-columns:minmax(0,1fr)}}
 .join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
+.flead{font:600 clamp(22px,2.6vw,30px)/1.4 "Noto Sans JP",sans-serif;margin:0 0 8px}.ftag{font:500 13px Lexend,sans-serif;letter-spacing:.16em;color:var(--glow);margin:0 0 18px}.steps .st{display:inline-block;font-size:12px;font-weight:500;padding:1px 9px;border:1px solid var(--line);border-radius:99px;color:var(--glow);margin-left:8px;vertical-align:2px}.steps ul{margin:10px 0 0;padding-left:1.2em;color:var(--dim);font-size:15px}.steps h4{font-size:14px;margin:18px 0 0}
 </style>
 </head>
 <body>
@@ -94,7 +95,7 @@ details p{color:var(--dim);margin:10px 0 0}
 <header class="hero"><div class="w">
 <div>
 <h1>V-APP</h1>
-<p class="tag">RENAISSANCE x INFINITE POSSIBILITIES</p>
+<p class="tag">RENAISSANCE × INFINITE POSSIBILITIES</p>
 <p class="lead">ソフトの力で、<br>あなたの車をハイテクに。</p>
 <p>V-APP は、V37 スカイライン、INFINITI Q50・Q60 を中心に、App Garage 対応ナビにインストールする無料のメーターアプリです。回転数やパワー、G、電池残量（SOC）など、15 種類の数値の中から、表示したいものを 5 つ選ぶことができます。V-APP で、あなた好みのメーターを作りましょう。OBD II ドングルは不要です。導入は FAT32 形式の USB-A で行います。</p>
 <a class="btn" href="#start">はじめかた</a><a class="btn g" href="#demo">デモを見る</a>
@@ -167,11 +168,13 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <section id="future"><div class="w">
 <h2>今後の展望</h2>
-<p class="sub">メーターの次は、純正ナビそのものをもっと便利に。いま取り組んでいる構想です。</p>
+<p class="flead">あなたのクルマの可能性は、無限大。</p>
+<p class="ftag">RENAISSANCE × INFINITE POSSIBILITIES</p>
+<p class="sub">車とインターネット、そしてあなたをつなぐ機能をよみがえらせ、さまざまなサービスとアプリを届けます。みんなの力で、あなたの毎日をもっと楽しく、彩り豊かに。</p>
 <div class="steps">
-<div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS との連携</b><p>サービスが終わった純正の通信機能 CARWINGS を、有志による OpenCARWINGS とつないで、ナビに情報が届く体験をよみがえらせます。</p><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">OpenCARWINGS について</a></p></div>
-<div><b>V-APP for Android / iOS</b><p>V-APP for Android / iOS は、車との通信を介し、さまざまなデータの可視化を軸に、コミュニティのランキング機能、仲間と走るコンボイ機能、週間ミッションを通じて、スカイラインのある生活に彩りを持たせます。iOS は USB、Android は Bluetooth を介して車と接続します。</p></div>
-<div><b>Android Auto キット</b><p>内装の取り外しをせずに、簡単に Android Auto を使えるようにします。</p></div>
+<div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS<span class="st">開発中</span></b><p>サービスが終わった純正の通信機能 CARWINGS を、有志による OpenCARWINGS と接続し、ナビにコンテンツが届く体験をよみがえらせます。</p><ul><li>V-APP 対応車種向けコンテンツの配信</li><li>スマホアプリとの連携</li></ul><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">OpenCARWINGS について</a></p></div>
+<div><b>V-APP for Android / iOS<span class="st">開発中</span></b><p>いつでもどこでも、あなたのカーライフを振り返りましょう。</p><h4>車載 V-APP との連携</h4><ul><li>車両信号の表示</li><li>ドライブ記録</li><li>自動給油検知</li></ul><p style="margin-top:8px">iOS は USB、Android は Bluetooth で車と接続します。</p><h4>オリジナルコンテンツ</h4><ul><li>ランキング</li><li>コンボイ</li><li>ミッション</li><li>ほかにも続々</li></ul><p style="margin-top:8px">今後は V-APP 対応車以外にも広げていきます。</p></div>
+<div><b>Android Auto キット<span class="st">研究中</span></b><p>内装を外さず、純正ナビに Android Auto を表示できる小型キット。</p></div>
 </div>
 </div></section>
 
@@ -180,7 +183,7 @@ details p{color:var(--dim);margin:10px 0 0}
 <details><summary>お金はかかりますか？</summary><p>かかりません。メーターと記録の機能は無料です。開発は、任意のチップで応援してくれるサポーターに支えられています。</p></details>
 <details><summary>車に悪い影響はありませんか？</summary><p>配布版は、車が流している信号を読んで表示・記録するだけで、車の設定やプログラムは書き換えません。メーターの切り替えや設定は停車中だけにしています。</p></details>
 <details><summary>表示される値は正確ですか？</summary><p>車が送ってくる値はそのまま表示します。ブーストなど計算で出している値には「EST」の印を付けて、実測と区別しています。</p></details>
-<details><summary>位置情報は記録されますか？</summary><p>されません。記録には位置情報を入れていません。</p></details>
+<details><summary>位置情報は記録されますか？</summary><p>されません。車載版の記録には位置情報を入れていません。</p></details>
 <details><summary>日本以外の車でも使えますか？</summary><p>App Garage のある INFINITI Q50・Q60 などで動いています。英語の案内もあります。中国のオーナーは WeChat のグループで参加しています。</p></details>
 </div></section>
 
