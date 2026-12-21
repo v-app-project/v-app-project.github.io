@@ -208,5 +208,8 @@ if(s.updated){const d=new Date(s.updated.replace(/\//g,'-')+'T00:00:00');if(!isN
 }).catch(()=>{});
 }
 </script>
+<script>
+document.querySelectorAll('a[lang]').forEach(function(a){var m={ja:'ja',en:'en','zh-Hans':'zh'}[a.getAttribute('lang')];if(m&&/^(\.\/|index\.html|en\.html|zh\.html)$/.test(a.getAttribute('href')))a.addEventListener('click',function(){try{localStorage.setItem('vapp-lang',m)}catch(e){}});});
+</script>
 </body>
 </html>

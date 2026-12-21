@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<script>
+(function(){try{
+var p=localStorage.getItem('vapp-lang');
+if(!p){var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
+p=l.indexOf('ja')===0?'ja':(l.indexOf('zh')===0?'zh':'en');}
+if(p==='en')location.replace('en.html'+location.hash);
+else if(p==='zh')location.replace('zh.html'+location.hash);
+}catch(e){}})();
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>V-APP Project</title>
@@ -207,6 +216,9 @@ set('n-cars',s.cars_confirmed);
 if(s.updated)set('n-updated',s.updated+' 時点');
 }).catch(()=>{});
 }
+</script>
+<script>
+document.querySelectorAll('a[lang]').forEach(function(a){var m={ja:'ja',en:'en','zh-Hans':'zh'}[a.getAttribute('lang')];if(m&&/^(\.\/|index\.html|en\.html|zh\.html)$/.test(a.getAttribute('href')))a.addEventListener('click',function(){try{localStorage.setItem('vapp-lang',m)}catch(e){}});});
 </script>
 </body>
 </html>
