@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V-APP Project</title>
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="zh-Hans" href="zh.html">
+<meta name="claude:search" content="V-APP Project の公式ホームページ。V37 スカイラインと INFINITI Q50・Q60 の純正ナビで使う無料のメーターアプリ V-APP を、はじめて知る人向けに紹介する。できること、デモ動画、はじめかた、対応車種、コミュニティの数字、今後の展望、よくある質問を、紺色の夜の地平線を背景にしたダークなデザインで見せる。アプリ紹介サイト、ランディングページ。">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#01030a;--band:#070c1c;--ink:#ece6dc;--dim:#a9a49c;--glow:#f0e2ce;--blue:#4a6cff;--line:#1c2440}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--glow)}
+img,video{display:block;width:100%;height:auto;border-radius:10px}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(1,3,10,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font:600 17px Lexend,sans-serif;letter-spacing:.18em;display:flex;align-items:center;gap:10px;margin-right:auto}
+nav b img{width:28px;border-radius:6px}
+nav a{color:var(--dim);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--ink)}
+@media(max-width:640px){nav a.o{display:none}}
+.hero{position:relative;padding:72px 0 64px;background:radial-gradient(ellipse 70% 38% at 50% 58%,rgba(240,226,206,.16),transparent 70%),var(--bg)}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+h1{font:300 clamp(40px,6vw,64px)/1.05 Lexend,sans-serif;letter-spacing:.2em;margin:0 0 14px}
+.tag{font:400 13px Lexend,sans-serif;letter-spacing:.14em;color:var(--dim);margin:0 0 26px}
+.lead{font-size:clamp(20px,2.4vw,26px);font-weight:500;line-height:1.5;margin:0 0 18px}
+.hero p{color:var(--dim);margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700}
+.btn.g{background:transparent;border:1px solid var(--line);color:var(--ink);margin-left:10px}
+.shot{box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px var(--line);border-radius:10px}
+.cap{font-size:13px;color:var(--dim);margin-top:10px}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section.b{background:var(--band)}
+h2{font:600 clamp(26px,3.4vw,38px)/1.2 "Noto Sans JP",sans-serif;margin:0 0 14px}
+.sub{color:var(--dim);max-width:46em;margin:0 0 40px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:8px}
+@media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nums div{border-left:2px solid var(--blue);padding:4px 0 4px 16px}
+.nums strong{display:block;font:300 clamp(34px,4.4vw,52px)/1.1 Lexend,sans-serif;color:var(--glow)}
+.nums span{font-size:14px;color:var(--dim)}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 36px}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat h3{font-size:19px;margin:16px 0 6px}
+.feat p{color:var(--dim);margin:0}
+.two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:44px;align-items:center}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:500;font-size:13px}
+td:first-child{font-weight:700;white-space:nowrap}
+.ok{color:#9be3a8}.est{color:var(--glow)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:20px}
+.flow b{display:block;font-size:17px;margin-bottom:6px}
+.flow p{margin:0;color:var(--dim);font-size:15px}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl time{font:400 15px Lexend,sans-serif;color:var(--glow)}
+.pol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:860px){.pol{grid-template-columns:minmax(0,1fr)}}
+.pol h3{font-size:17px;margin:0 0 6px}
+.pol p{margin:0;color:var(--dim);font-size:15px}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+footer p{margin:4px 0}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
+.steps i{font:300 30px Lexend,sans-serif;font-style:normal;color:var(--glow);display:block;margin-bottom:6px}
+.steps b{display:block;font-size:17px;margin-bottom:6px}
+.steps p{margin:0;color:var(--dim);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
+details p{color:var(--dim);margin:10px 0 0}
+.upd{font-size:13px;color:var(--dim);margin-top:14px}
+.steps.s4{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.steps.s4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps.s4{grid-template-columns:minmax(0,1fr)}}
+.join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
+.flags{margin-top:6px;font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+<nav><div class="w"><b><img src="img/icon.png" alt="">V-APP</b><a class="o" href="#what">できること</a><a class="o" href="#start">はじめかた</a><a class="o" href="#cars">対応車種</a><a class="o" href="#future">今後の展望</a><a class="o" href="#faq">よくある質問</a><a href="en.html" lang="en">English</a><a href="zh.html" lang="zh-Hans">简体中文</a><a href="#join">コミュニティ</a></div></nav>
+
+<header class="hero"><div class="w">
+<div>
+<h1>V-APP</h1>
+<p class="tag">RENAISSANCE x INFINITE POSSIBILITIES</p>
+<p class="lead">ソフトの力で、<br>あなたの車をハイテクに。</p>
+<p>V-APP は、V37 スカイライン、INFINITI Q50・Q60 を中心に、App Garage 対応ナビにインストールする無料のメーターアプリです。回転数やパワー、G、電池残量（SOC）など、15 種類の数値の中から、表示したいものを 5 つ選ぶことができます。V-APP で、あなた好みのメーターを作りましょう。OBD II ドングルは不要です。導入は FAT32 形式の USB-A で行います。</p>
+<a class="btn" href="#start">はじめかた</a><a class="btn g" href="#demo">デモを見る</a>
+</div>
+<div><img class="shot" src="img/hero.png" alt="V-APP のメーター画面。左から回転数、車速、ハイブリッド電池の 3 連メーター"><p class="cap">350GT HYBRID での表示（記録した走行を再生したデモ）</p></div>
+</div></header>
+
+<section id="what" class="b"><div class="w">
+<h2>できること</h2>
+<p class="sub">あなたのスカイライン、下画面が暇していませんか？<br>V-APP は、車両信号を基にした値から、ドライブに役立つ数字を可視化します。</p>
+<div class="feat">
+<div><img class="shot" src="img/picker.png" alt="15 種類のメーターから選ぶ画面"><h3>好きなメーターを選ぼう</h3><p>エンジンの回転数、出力、トルク、燃費、水温、G など 15 種類から、好きなものを並べられます。ドライブの状況に応じて、いつでも入れ替えられます。</p></div>
+<div><img class="shot" src="img/hero.png" alt="ハイブリッドの電池を表示した画面"><h3>あなたのハイブリッドをより魅力的に</h3><p>HEV 車では、電池残量（SOC）や回生を可視化します。これにより、さらなる燃費運転のコツを得る助けとなるでしょう。</p></div>
+<div><img class="shot" src="img/gforce.png" alt="G ボールを表示した画面"><h3>もっとうまく運転したいですか？</h3><p>前後・左右にかかる G を点と線で表示します。ワインディングやサーキットだけではなく、街中でもあなたのドライブが一目でわかるでしょう。</p></div>
+<div><img class="shot" src="img/boost.png" alt="3.0t 用の油圧・出力・ブーストのメーター"><h3>パワートレインに合わせた表示機能</h3><p>App Garage に対応した車種・グレードは多岐にわたります。アプリが起動すると、あなたの車のパワートレインとグレードを見分けます。たとえば、ターボ車にはブースト計、4WD 車には前輪への駆動配分メーターが備わります。</p></div>
+</div>
+</div></section>
+
+<section id="demo"><div class="w two">
+<div><video src="img/demo.mp4" controls muted playsinline preload="metadata" poster="img/hero.png" aria-label="V-APP のデモ動画"></video><p class="cap">デモ動画（57 秒、記録した走行の再生）</p></div>
+<div><h2>シンプルで、どこか懐かしい。</h2><p class="sub" style="margin:0">真夜中の地平線をイメージした背景の上に、青いメーターリングが光ります。シンプルで現代的、だけどどこか懐かしさを感じるデザインにしました。</p></div>
+</div></section>
+
+<section id="start" class="b"><div class="w">
+<h2>はじめかた</h2>
+<p class="sub">このアプリはサポーターの支援により、無料で配布されています。ダウンロード・サポートは V-APP Project のコミュニティ（Discord・WeChat）で行っています。</p>
+<div class="steps s4">
+<div><i>1</i><b>対応車種か確認する</b><p>純正ナビの下画面に App Garage はありますか？ 対応車種の例：スカイライン、Q50、Q60、Q70、QX50 など（年式・装備によって差があります。動作確認済みはスカイライン・Q50・Q60）。見つかりましたか？ おめでとう、これで V-APP が使えますね 🎉</p></div>
+<div><i>2</i><b>コミュニティに参加する</b><p>V-APP Project の Discord か WeChat に参加して、最新版を受け取ります。Discord は日本語と英語、WeChat は中国語圏の方向けです。</p></div>
+<div><i>3</i><b>車にインストールする</b><p>USB メモリにアプリをコピーし、App Garage の純正機能である USB 経由のアプリインストールを行います。詳しい手順はコミュニティでご案内します。</p></div>
+<div><i>4</i><b>コミュニティに貢献する</b><p>このプロジェクトの眼目は、このアプリを通じて、あなたのカーライフを充実させることにあります。積極的にログを共有し、コミュニティランキング（実燃費、走行距離など。今後も追加予定！）にエントリーしましょう。共有いただいたデータは、今後の新機能・サービス改善に活用します。</p></div>
+</div>
+<p class="upd">※ 位置情報などの個人情報を収集したり、車を遠隔で操作したりする機能は、本アプリにはありません。ご安心ください。</p>
+<div class="join" id="join">
+<div><b>Discord</b><p>日本語・英語でサポートしています。最新版のダウンロード、導入方法、ログの共有、ランキングはこちら。</p><a class="btn" href="https://discord.gg/eamnCfpmW7">Discord に参加する</a></div>
+<div><b>WeChat</b><p>中国語圏の方向けのグループです。下の ID を追加して、メッセージで連絡してください。グループに招待します。</p><p>WeChat ID：<code>Daifuku_Ram</code></p></div>
+</div>
+</div></section>
+
+<section id="cars"><div class="w">
+<h2>対応車種</h2>
+<p class="sub">オーナーの実車で動作を確かめた車種です。ほかの車種も、記録を送ってもらいながら対応を広げています。</p>
+<div class="scroll"><table>
+<thead><tr><th>車種</th><th>エンジン</th><th>状況</th></tr></thead>
+<tbody>
+<tr><td>スカイライン 350GT HYBRID</td><td>3.5 V6 ハイブリッド（2WD）</td><td class="ok">実車で確認</td></tr>
+<tr><td>スカイライン 350GT FOUR</td><td>3.5 V6 ハイブリッド（4WD）</td><td class="ok">実車で確認</td></tr>
+<tr><td>スカイライン 200GT-t</td><td>2.0 ターボ</td><td class="ok">実車で確認</td></tr>
+<tr><td>Q50 2.0t（中国）</td><td>2.0 ターボ</td><td class="ok">実車で確認</td></tr>
+<tr><td>Q50 3.7（中国）</td><td>3.7 V6</td><td class="ok">実車で確認</td></tr>
+<tr><td>Q60 3.0t（米国）</td><td>3.0 V6 ツインターボ</td><td class="ok">実車で確認</td></tr>
+<tr><td>Red Sport 400</td><td>3.0 V6 ツインターボ（高出力）</td><td class="est">未検証・テスター募集中</td></tr>
+<tr><td>QX50</td><td>2.0 VC ターボ</td><td class="est">未検証・テスター募集中</td></tr>
+<tr><td>Q50 2.2d</td><td>2.2 ディーゼル</td><td class="est">未検証・テスター募集中</td></tr>
+<tr><td>Q70 5.6</td><td>5.6 V8</td><td class="est">未検証・テスター募集中</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="community" class="b"><div class="w">
+<h2>世界のオーナーと一緒に作っています</h2>
+<p class="sub">V-APP は、オーナーが集まる Discord と WeChat のコミュニティで配布し、走った記録を返してもらいながら育てています。2026 年 12 月 16 日に配布を始めました。</p>
+<div class="nums">
+<div><strong id="n-members">162</strong><span>Discord の参加者</span></div>
+<div><strong id="n-countries">5+</strong><span>テスターのいる国</span></div>
+<div><strong id="n-cars">6</strong><span>実車で確かめた車種</span></div>
+<div><strong id="n-dials">15</strong><span>選べるメーター</span></div>
+</div>
+<p class="upd" id="n-updated">12/21 時点</p>
+</div></section>
+
+<section id="future"><div class="w">
+<h2>今後の展望</h2>
+<p class="sub">メーターの次は、純正ナビそのものをもっと便利に。いま取り組んでいる構想です。</p>
+<div class="steps">
+<div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS との連携</b><p>サービスが終わった純正の通信機能 CARWINGS を、有志による OpenCARWINGS とつないで、ナビに情報が届く体験をよみがえらせます。</p><p style="margin-top:10px"><a href="https://github.com/developerfromjokela/opencarwings">OpenCARWINGS について</a></p></div>
+<div><b>スマホアプリとの連携</b><p>スマホで探した目的地を純正ナビにそのまま送ったり、走りや燃費の記録をスマホで振り返ったりできるようにします。</p></div>
+<div><b>純正ナビの Android Auto 対応</b><p>もともと対応していない純正ナビの画面に、Android Auto を映せるようにすることを目指しています。</p></div>
+</div>
+</div></section>
+
+<section id="faq" class="b"><div class="w">
+<h2>よくある質問</h2>
+<details><summary>お金はかかりますか？</summary><p>かかりません。メーターと記録の機能は無料です。開発は、任意のチップで応援してくれるサポーターに支えられています。</p></details>
+<details><summary>車に悪い影響はありませんか？</summary><p>配布版は、車が流している信号を読んで表示・記録するだけで、車の設定やプログラムは書き換えません。メーターの切り替えや設定は停車中だけにしています。</p></details>
+<details><summary>表示される値は正確ですか？</summary><p>車が送ってくる値はそのまま表示します。ブーストなど計算で出している値には「EST」の印を付けて、実測と区別しています。</p></details>
+<details><summary>位置情報は記録されますか？</summary><p>されません。記録には位置情報を入れていません。</p></details>
+<details><summary>日本以外の車でも使えますか？</summary><p>App Garage のある INFINITI Q50・Q60 などで動いています。英語の案内もあります。中国のオーナーは WeChat のグループで参加しています。</p></details>
+</div></section>
+
+<footer><div class="w">
+<p>&copy; V-APP Project 2026</p>
+<p>V-APP は非公式のアプリです。日産自動車株式会社および INFINITI とは関係ありません。スカイライン、INFINITI、Q50、Q60 は各社の商標です。</p>
+</div></footer>
+<script>
+{
+const set=(id,v)=>{const e=document.getElementById(id);if(e&&v!=null)e.textContent=v};
+fetch('stats.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(s=>{
+if(!s)return;
+set('n-members',s.members);
+set('n-cars',s.cars_confirmed);
+if(s.updated)set('n-updated',s.updated+' 時点');
+}).catch(()=>{});
+}
+</script>
+</body>
+</html>
