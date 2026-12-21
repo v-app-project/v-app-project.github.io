@@ -110,6 +110,7 @@ details p{color:var(--dim);margin:10px 0 0}
 .join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
 .flead{font:600 clamp(22px,2.6vw,30px)/1.4 "Noto Sans JP",sans-serif;margin:0 0 8px}.ftag{font:500 13px Lexend,sans-serif;letter-spacing:.16em;color:var(--glow);margin:0 0 18px}.steps .st{display:inline-block;font-size:12px;font-weight:500;padding:1px 9px;border:1px solid var(--line);border-radius:99px;color:var(--glow);margin-left:8px;vertical-align:2px}.steps ul{margin:10px 0 0;padding-left:1.2em;color:var(--dim);font-size:15px}.steps h4{font-size:14px;margin:18px 0 0}
+h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;height:auto;margin-left:-14px}
 </style>
 </head>
 <body>
@@ -117,13 +118,12 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <header class="hero"><div class="w">
 <div>
-<h1>V-APP</h1>
-<p class="tag">RENAISSANCE × INFINITE POSSIBILITIES</p>
+<h1 class="logo"><img src="img/logo.svg" alt="V-APP RENAISSANCE × INFINITE POSSIBILITIES" width="340"></h1>
 <p class="lead">ソフトの力で、<br>あなたの車をハイテクに。</p>
 <p>V-APP は、V37 スカイライン、INFINITI Q50・Q60 を中心に、App Garage 対応ナビにインストールする無料のメーターアプリです。回転数やパワー、G、電池残量（SOC）など、15 種類の数値の中から、表示したいものを 5 つ選ぶことができます。V-APP で、あなた好みのメーターを作りましょう。OBD II ドングルは不要です。導入は FAT32 形式の USB-A で行います。</p>
 <a class="btn" href="#join">コミュニティに参加する</a><a class="btn g" href="#support">支援する</a>
 </div>
-<div><img class="shot" src="img/hero.png" alt="V-APP のメーター画面。左から回転数、車速、ハイブリッド電池の 3 連メーター"><p class="cap">350GT HYBRID での表示（記録した走行を再生したデモ）</p></div>
+<div><img class="shot" src="img/hero.png" alt="V-APP のメーター画面。左からブースト、出力、トルクの 3 連メーター"><p class="cap">200GT-t での表示（記録した走行を再生したデモ）</p></div>
 </div></header>
 
 <section id="what" class="b"><div class="w">
@@ -131,14 +131,14 @@ details p{color:var(--dim);margin:10px 0 0}
 <p class="flead">下画面が、主役になる。</p><p class="sub">あなたのスカイライン、下画面が暇していませんか？<br>V-APP は、車両信号を基にした値から、ドライブに役立つ数字を可視化します。</p>
 <div class="feat">
 <div><img class="shot" src="img/picker.png" alt="15 種類のメーターから選ぶ画面"><h3>選べる。並べる。入れ替える。</h3><p>エンジンの回転数、出力、トルク、燃費、水温、G など 15 種類から、好きなものを並べられます。ドライブの状況に応じて、いつでも入れ替えられます。</p></div>
-<div><img class="shot" src="img/hero.png" alt="ハイブリッドの電池を表示した画面"><h3>ハイブリッドを、もっと味わう。</h3><p>HEV 車では、電池残量（SOC）や回生を可視化します。これにより、さらなる燃費運転のコツを得る助けとなるでしょう。</p></div>
+<div><img class="shot" src="img/hybrid.png" alt="ハイブリッドの電池を表示した画面"><h3>ハイブリッドを、もっと味わう。</h3><p>HEV 車では、電池残量（SOC）や回生を可視化します。これにより、さらなる燃費運転のコツを得る助けとなるでしょう。</p></div>
 <div><img class="shot" src="img/gforce.png" alt="G ボールを表示した画面"><h3>その G、見えていますか。</h3><p>前後・左右にかかる G を点と線で表示します。ワインディングやサーキットだけではなく、街中でもあなたのドライブが一目でわかるでしょう。</p></div>
 <div><img class="shot" src="img/boost.png" alt="3.0t 用の油圧・出力・ブーストのメーター"><h3>あなたの車を、知っている。</h3><p>App Garage に対応した車種・グレードは多岐にわたります。アプリが起動すると、あなたの車のパワートレインとグレードを見分けます。たとえば、ターボ車にはブースト計、4WD 車には前輪への駆動配分メーターが備わります。</p></div>
 </div>
 </div></section>
 
 <section id="demo"><div class="w two">
-<div><video src="img/demo.mp4" controls muted playsinline preload="metadata" poster="img/hero.png" aria-label="V-APP のデモ動画"></video><p class="cap">デモ動画（57 秒、記録した走行の再生）</p></div>
+<div><video src="img/demo.mp4" controls muted playsinline preload="metadata" poster="img/hybrid.png" aria-label="V-APP のデモ動画"></video><p class="cap">デモ動画（57 秒、記録した走行の再生）</p></div>
 <div><h2>シンプルで、<br>どこか懐かしい。</h2><p class="sub" style="margin:0">真夜中の地平線をイメージした背景の上に、青いメーターリングが光ります。シンプルで現代的、だけどどこか懐かしさを感じるデザインにしました。</p></div>
 </div></section>
 

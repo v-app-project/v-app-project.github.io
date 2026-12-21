@@ -101,6 +101,7 @@ details p{color:var(--dim);margin:10px 0 0}
 .join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
 .flead{font:600 clamp(22px,2.6vw,30px)/1.4 "Noto Sans JP",sans-serif;margin:0 0 8px}.ftag{font:500 13px Lexend,sans-serif;letter-spacing:.16em;color:var(--glow);margin:0 0 18px}.steps .st{display:inline-block;font-size:12px;font-weight:500;padding:1px 9px;border:1px solid var(--line);border-radius:99px;color:var(--glow);margin-left:8px;vertical-align:2px}.steps ul{margin:10px 0 0;padding-left:1.2em;color:var(--dim);font-size:15px}.steps h4{font-size:14px;margin:18px 0 0}
+h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;height:auto;margin-left:-14px}
 </style>
 </head>
 <body>
@@ -108,13 +109,12 @@ details p{color:var(--dim);margin:10px 0 0}
 
 <header class="hero"><div class="w">
 <div>
-<h1>V-APP</h1>
-<p class="tag">RENAISSANCE × INFINITE POSSIBILITIES</p>
+<h1 class="logo"><img src="img/logo.svg" alt="V-APP RENAISSANCE × INFINITE POSSIBILITIES" width="340"></h1>
 <p class="lead">Your car, high-tech again.<br>Powered by software.</p>
 <p>V-APP is a free gauge app you install on App Garage-equipped infotainment, mainly on the Nissan Skyline V37 and INFINITI Q50 and Q60. Pick 5 of 15 readouts, including RPM, power, G-force and hybrid battery charge (SOC), and build the gauge cluster you want. No OBD-II dongle needed. You install it from a FAT32-formatted USB-A drive.</p>
 <a class="btn" href="#join">Join the community</a><a class="btn g" href="#support">Support</a>
 </div>
-<div><img class="shot" src="img/hero.png" alt="V-APP gauges: RPM, speed and hybrid battery"><p class="cap">Skyline 350GT HYBRID (demo replaying a recorded drive)</p></div>
+<div><img class="shot" src="img/hero.png" alt="V-APP gauges: boost, power and torque"><p class="cap">Skyline 200GT-t (demo replaying a recorded drive)</p></div>
 </div></header>
 
 <section id="what" class="b"><div class="w">
@@ -122,14 +122,14 @@ details p{color:var(--dim);margin:10px 0 0}
 <p class="flead">Your lower screen, center stage.</p><p class="sub">Is your lower screen just sitting there?<br>V-APP turns your car's own signals into numbers that make every drive more useful.</p>
 <div class="feat">
 <div><img class="shot" src="img/picker.png" alt="Screen for choosing from 15 gauges"><h3>Choose. Arrange. Swap.</h3><p>Pick from 15 readouts such as RPM, power, torque, fuel economy, coolant temperature and G-force. Swap them any time to suit the drive.</p></div>
-<div><img class="shot" src="img/hero.png" alt="Hybrid battery gauge"><h3>Feel more of your hybrid.</h3><p>On hybrids, V-APP shows battery charge (SOC) and regeneration, helping you learn the knack of driving for economy.</p></div>
+<div><img class="shot" src="img/hybrid.png" alt="Hybrid battery gauge"><h3>Feel more of your hybrid.</h3><p>On hybrids, V-APP shows battery charge (SOC) and regeneration, helping you learn the knack of driving for economy.</p></div>
 <div><img class="shot" src="img/gforce.png" alt="G-force display"><h3>See every G.</h3><p>See longitudinal and lateral G-forces as a dot, with peak values joined by a line, whether you're on a mountain road, at the track or just driving around town.</p></div>
 <div><img class="shot" src="img/boost.png" alt="Oil pressure, power and boost gauges for the 3.0t"><h3>It knows your car.</h3><p>App Garage covers many models and trims. When V-APP starts, it recognises your car's powertrain and trim. Turbo cars get a boost gauge, and AWD cars get a front-axle torque split gauge.</p></div>
 </div>
 </div></section>
 
 <section id="demo"><div class="w two">
-<div><video src="img/demo.mp4" controls muted playsinline preload="metadata" poster="img/hero.png" aria-label="V-APP demo video"></video><p class="cap">Demo video (57 s, replaying a recorded drive)</p></div>
+<div><video src="img/demo.mp4" controls muted playsinline preload="metadata" poster="img/hybrid.png" aria-label="V-APP demo video"></video><p class="cap">Demo video (57 s, replaying a recorded drive)</p></div>
 <div><h2>Simple, with a touch of nostalgia.</h2><p class="sub" style="margin:0">Blue gauge rings glow over a background inspired by a midnight horizon. Clean and modern, yet somehow familiar.</p></div>
 </div></section>
 
