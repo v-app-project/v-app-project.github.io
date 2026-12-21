@@ -17,7 +17,7 @@ jobs:
       - name: Update stats.json from the Discord invite
         env:
           INVITE: eamnCfpmW7       # permanent invite to the V-APP Project server
-          BOT_COUNT: ${{ vars.DISCORD_BOT_COUNT || '0' }}
+          BOT_COUNT: ${{ vars.DISCORD_BOT_COUNT || '2' }}   # V-APP Bot and Patreon
         run: |
           python3 - <<'PY'
           import json, os, urllib.request, datetime
