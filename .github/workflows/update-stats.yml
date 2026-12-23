@@ -1,0 +1,49 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "0 15 * * *"   # 0:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update stats.json from the Discord invite
+        env:
+          INVITE: eamnCfpmW7       # permanent invite to the V-APP Project server
+          BOT_COUNT: ${{ vars.DISCORD_BOT_COUNT || '2' }}   # V-APP Bot and Patreon
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, datetime
+          req = urllib.request.Request(
+              f"https://discord.com/api/v10/invites/{os.environ['INVITE']}?with_counts=true",
+              headers={"User-Agent": "v-app-stats (GitHub Actions)"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              data = json.load(r)
+          total = int(data["approximate_member_count"])
+          members = total - int(os.environ["BOT_COUNT"])
+          with open("stats.json", encoding="utf-8") as f:
+              stats = json.load(f)
+          jst = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
+          stats["members"] = members
+          stats["updated"] = jst.strftime("%Y/%m/%d")
+          with open("stats.json", "w", encoding="utf-8") as f:
+              f.write(json.dumps(stats, ensure_ascii=False, separators=(",", ":")) + "\n")
+          print("members", members, "(server total", total, ")")
+          PY
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet stats.json; then
+            echo "No change"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -am "stats: daily update $(TZ=Asia/Tokyo date +%F)"
+          git push
