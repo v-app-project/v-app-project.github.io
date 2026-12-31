@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>V-APP Project</title>
-<meta name="description" content="Your car, high-tech again. A free gauge app for the factory infotainment of the Nissan Skyline V37 and INFINITI Q50 and Q60.">
+<meta name="description" content="Beyond the App Garage. In your car and on your phone. A free gauge app for the factory infotainment of the Nissan Skyline V37 and INFINITI Q50 and Q60.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="V-APP Project">
 <meta property="og:title" content="V-APP Project">
-<meta property="og:description" content="Your car, high-tech again. A free gauge app for the factory infotainment of the Nissan Skyline V37 and INFINITI Q50 and Q60.">
+<meta property="og:description" content="Beyond the App Garage. In your car and on your phone. A free gauge app for the factory infotainment of the Nissan Skyline V37 and INFINITI Q50 and Q60.">
 <meta property="og:url" content="https://v-app-project.github.io/en.html">
 <meta property="og:image" content="https://v-app-project.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="V-APP Project">
-<meta name="twitter:description" content="Your car, high-tech again. A free gauge app for the factory infotainment of the Nissan Skyline V37 and INFINITI Q50 and Q60.">
+<meta name="twitter:description" content="Beyond the App Garage. In your car and on your phone. A free gauge app for the factory infotainment of the Nissan Skyline V37 and INFINITI Q50 and Q60.">
 <meta name="twitter:image" content="https://v-app-project.github.io/img/og.png">
 <link rel="alternate" hreflang="zh-Hans" href="zh.html">
 <link rel="alternate" hreflang="ja" href="./">
@@ -101,21 +101,57 @@ details p{color:var(--dim);margin:10px 0 0}
 .join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
 .flead{font:600 clamp(22px,2.6vw,30px)/1.4 "Noto Sans JP",sans-serif;margin:0 0 8px}.ftag{font:500 13px Lexend,sans-serif;letter-spacing:.16em;color:var(--glow);margin:0 0 18px}.steps .st{display:inline-block;font-size:12px;font-weight:500;padding:1px 9px;border:1px solid var(--line);border-radius:99px;color:var(--glow);margin-left:8px;vertical-align:2px}.steps ul{margin:10px 0 0;padding-left:1.2em;color:var(--dim);font-size:15px}.steps h4{font-size:14px;margin:18px 0 0}
-h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;height:auto;margin-left:-14px}
+nav a{white-space:nowrap}@media(max-width:400px){nav .w{gap:12px}nav a{font-size:13px}}
+nav b img.wm{width:100px;height:auto;border-radius:0}
+.hero{padding:56px 0 0;background:var(--bg);overflow:hidden}
+.hero .w{position:relative;z-index:1;grid-template-columns:minmax(0,1fr) 334px;gap:56px;align-items:start;padding-bottom:max(48px,3.4vw)}
+.hero h1{font:400 clamp(34px,3.7vw,52px)/1.4 "Noto Sans JP",sans-serif;letter-spacing:0;color:var(--glow);margin:0 0 30px}
+.hero .txt{padding:36px 0 calc(17vw + 40px)}
+.hero .txt p{max-width:30em;margin:0 0 14px;font-size:17px}
+.hero .txt p.req{font-size:14px;max-width:none;margin:0 0 26px}
+.car{position:absolute;left:0;right:0;bottom:0;border-radius:0;-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}
+.phone{border:6px solid #262d45;border-radius:36px;overflow:hidden;background:#111;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.phone img{border-radius:0}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:32px}
+.apps figure{margin:0}.apps .phone{border-width:5px;border-radius:28px}.apps figcaption{margin-top:14px;font-size:17px}
+.attr{display:block;font-size:12px;color:var(--dim)}.attr a{color:inherit;text-decoration:none}
+.hero h1{text-wrap:balance}
+.incar{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}.incar p{margin:0;color:var(--dim)}.incar .cap{margin-top:10px}
+.steps.s5{grid-template-columns:repeat(6,minmax(0,1fr))}.steps.s5 div{grid-column:span 2}.steps.s5 div:nth-child(n+4){grid-column:span 3}
+@media(max-width:1000px){.steps.s5{grid-template-columns:repeat(2,minmax(0,1fr))}.steps.s5 div,.steps.s5 div:nth-child(n+4){grid-column:auto}.steps.s5 div:last-child{grid-column:1/-1}}
+@media(max-width:860px){.incar{grid-template-columns:minmax(0,1fr)}.apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}.apps .phone{border-width:4px;border-radius:22px}.apps figcaption{font-size:15px;margin-top:10px}
+.hero h1{font-size:min(8vw,44px)}.hero{padding-top:32px}.hero .w{grid-template-columns:minmax(0,1fr);gap:36px;padding-bottom:30vw}.hero .txt{padding:0}.hero h1{margin-bottom:20px}.hero .txt p{font-size:16px}.hero .phone{width:min(62vw,300px);margin:0 auto;border-width:5px;border-radius:30px}}
+@media(max-width:560px){.steps.s5{grid-template-columns:minmax(0,1fr)}.btn{padding:0 18px}}
 </style>
 </head>
 <body>
-<nav><div class="w"><b><img src="img/icon.png" alt="">V-APP</b><a class="o" href="#what">Features</a><a class="o" href="#start">Get started</a><a class="o" href="#cars">Cars</a><a class="o" href="#future">Roadmap</a><a class="o" href="#faq">FAQ</a><a href="./" lang="ja">日本語</a><a href="zh.html" lang="zh-Hans">简体中文</a><a href="#join">Community</a></div></nav>
+<nav><div class="w"><b><img class="wm" src="img/wordmark.svg" alt="V-APP" width="100" height="17"></b><a class="o" href="#what">Features</a><a class="o" href="#start">Get started</a><a class="o" href="#cars">Cars</a><a class="o" href="#future">Roadmap</a><a class="o" href="#faq">FAQ</a><a href="./" lang="ja">日本語</a><a href="zh.html" lang="zh-Hans">简体中文</a><a href="#join">Community</a></div></nav>
 
-<header class="hero"><div class="w">
-<div>
-<h1 class="logo"><img src="img/logo.svg" alt="V-APP RENAISSANCE × INFINITE POSSIBILITIES" width="340"></h1>
-<p class="lead">Your car, high-tech again.<br>Powered by software.</p>
-<p>V-APP is a free gauge app you install on App Garage-equipped infotainment, mainly on the Nissan Skyline V37 and INFINITI Q50 and Q60. Pick 5 of 15 readouts, including RPM, power, G-force and hybrid battery charge (SOC), and build the gauge cluster you want. No OBD-II dongle needed. You install it from a FAT32-formatted USB-A drive.</p>
+<header class="hero"><picture><source media="(max-width:860px)" srcset="img/hero-car-phone.webp"><img class="car" src="img/hero-car-pc.webp" alt=""></picture><div class="w">
+<div class="txt">
+<h1>Beyond the App Garage.<br>In your car and on your phone.</h1>
+<p>V-APP now works with Android phones. Connect to your car over Bluetooth to see live gauge values, drive logs and a map of where you drove on your phone. You can also join the community rankings from the app.</p>
+<p class="req">Requires Android 8.0 or later and in-car V-APP 0.2.0.0 or later.</p>
 <a class="btn" href="#join">Join the community</a><a class="btn g" href="#support">Support</a>
 </div>
-<div><img class="shot" src="img/hero.png" alt="V-APP gauges: boost, power and torque"><p class="cap">Skyline 200GT-t (demo replaying a recorded drive)</p></div>
+<div class="phone"><img src="img/app-home-en.webp" alt="Home screen of V-APP for Android" width="1080" height="2430"></div>
 </div></header>
+
+<section id="android" class="b"><div class="w">
+<h2>V-APP for Android</h2>
+<div class="apps">
+<figure><div class="phone"><img src="img/app-home-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>Home</figcaption></figure>
+<figure><div class="phone"><img src="img/app-map-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>Map of where you drove<small class="attr"><a href="https://www.mapbox.com/about/maps/">© Mapbox</a> <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a></small></figcaption></figure>
+<figure><div class="phone"><img src="img/app-fuel-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>Refuel log</figcaption></figure>
+<figure><div class="phone"><img src="img/app-ranking-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>Community rankings</figcaption></figure>
+</div>
+</div></section>
+
+<section id="incar"><div class="w incar">
+<div><h2>In-car V-APP</h2>
+<p>V-APP is a free gauge app you install on App Garage-equipped infotainment, mainly on the Nissan Skyline V37 and INFINITI Q50 and Q60. Pick 5 of 15 readouts, including RPM, power, G-force and hybrid battery charge (SOC), and build the gauge cluster you want. No OBD-II dongle needed. You install it from a FAT32-formatted USB-A drive.</p></div>
+<div><img class="shot" src="img/hero.png" alt="V-APP gauges: boost, power and torque"><p class="cap">Skyline 200GT-t (demo replaying a recorded drive)</p></div>
+</div></section>
 
 <section id="what" class="b"><div class="w">
 <h2>What it does</h2>
@@ -136,13 +172,14 @@ h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;heig
 <section id="start" class="b"><div class="w">
 <h2>Get started</h2>
 <p class="flead">Getting started is easy.</p><p class="sub">V-APP is free, thanks to our supporters. Downloads and support are in the V-APP Project community on Discord and WeChat.</p>
-<div class="steps s4">
+<div class="steps s5">
 <div><i>1</i><b>Find App Garage</b><p>Is there an App Garage icon on the lower screen of your infotainment? It's found on cars such as the Skyline, Q50, Q60, Q70 and QX50, depending on year and equipment (tested so far on the Skyline, Q50 and Q60). Found it? Congratulations, you can use V-APP 🎉</p></div>
 <div><i>2</i><b>Join the community</b><p>Join the V-APP Project community on Discord or WeChat and get the latest version. Discord is in English and Japanese; WeChat is for Chinese-speaking owners.</p></div>
-<div><i>3</i><b>Install it</b><p>Copy the app to a USB drive and install it with App Garage's built-in USB app install. Step-by-step instructions are in the community.</p></div>
-<div><i>4</i><b>Drive and share</b><p>The whole point of this project is to make your life with your car richer. Share your logs and enter the community rankings (real-world fuel economy, distance and more to come). The logs you share help shape new features and improvements.</p></div>
+<div><i>3</i><b>Install it on your phone (Android)</b><p>Download the APK from the <a href="https://github.com/Hajime-37/v-app-project/releases/tag/android-0.1.0">download page</a> and open it. If your phone asks you to allow apps from this source, allow it and install. Pair the phone with your car over Bluetooth.</p></div>
+<div><i>4</i><b>Install it</b><p>Copy the app to a USB drive and install it with App Garage's built-in USB app install. Step-by-step instructions are in the community.</p></div>
+<div><i>5</i><b>Drive and share</b><p>The whole point of this project is to make your life with your car richer. Share your logs and enter the community rankings (real-world fuel economy, distance and more to come). The logs you share help shape new features and improvements.</p></div>
 </div>
-<p class="upd">V-APP does not collect location or other personal information, and it has no way to control your car remotely.</p>
+<p class="upd">Where you drove is saved only if you allow it, and only in the car and on the one phone you choose. V-APP has no way to control your car remotely.</p>
 <div class="join" id="join">
 <div><b>Discord</b><p>Support in English and Japanese. Get the latest version, install guide, log sharing and rankings here.</p><a class="btn" href="https://discord.gg/brqRexhcGv">Join the Discord</a></div>
 <div><b>WeChat</b><p>Our group for Chinese-speaking owners. Add the ID below and send a message, and we'll invite you to the group.</p><p>WeChat ID: <code>Daifuku_Ram</code></p></div>
@@ -187,7 +224,7 @@ h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;heig
 <p class="sub">We're bringing back the features that connect your car, the internet and you, and delivering services and apps on top. Together, let's make every day with your car more fun and colorful.</p>
 <div class="steps">
 <div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS<span class="st">In development</span></b><p>We connect the discontinued CARWINGS service to the community-run OpenCARWINGS, so content reaches your navigation again.</p><ul><li>Content for V-APP supported cars</li><li>Smartphone app integration</li></ul><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">About OpenCARWINGS</a></p></div>
-<div><b>V-APP for Android / iOS<span class="st">In development</span></b><p>Look back on your car life, anytime, anywhere.</p><h4>With in-car V-APP</h4><ul><li>Live vehicle data</li><li>Drive logs</li><li>Automatic refuel detection</li></ul><p style="margin-top:8px">iOS connects over USB, Android over Bluetooth.</p><h4>Original content</h4><ul><li>Rankings</li><li>Convoy drives</li><li>Missions</li><li>And more to come</li></ul><p style="margin-top:8px">Support for cars beyond V-APP is planned.</p></div>
+<div><b>V-APP for iOS<span class="st">In development</span></b><p>Look back on your car life, anytime, anywhere.</p><h4>With in-car V-APP</h4><ul><li>Live vehicle data</li><li>Drive logs</li><li>Automatic refuel detection</li></ul><p style="margin-top:8px">iOS connects to the car over USB.</p><h4>Original content</h4><ul><li>Convoy drives</li><li>Missions</li><li>And more to come</li></ul><p style="margin-top:8px">Support for cars beyond V-APP is planned.</p></div>
 <div><b>Android Auto Kit<span class="st">Researching</span></b><p>A compact kit that shows Android Auto on your factory screen, without removing any interior panels.</p></div>
 </div>
 </div></section>
@@ -197,7 +234,7 @@ h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;heig
 <details><summary>Does it cost anything?</summary><p>No. The gauges and logging are free. Development is backed by supporters who chip in with optional tips.</p></details>
 <details><summary>Can it harm my car?</summary><p>The public version only reads the signals your car already broadcasts, to display and log them. It does not change any car settings or software.</p></details>
 <details><summary>Are the numbers accurate?</summary><p>Values the car sends are shown as they are. Calculated values, such as boost, carry an "EST" mark so you can tell them apart from measured ones.</p></details>
-<details><summary>Does it record my location?</summary><p>No. The in-car app's logs contain no location data.</p></details>
+<details><summary>Does it record my location?</summary><p>Only if you allow it. Your routes are then kept only in the car and on the one phone you choose. They are not included in logs exported to USB or in the figures sent to the rankings.</p></details>
 <details><summary>Does it work outside Japan?</summary><p>Yes. It runs on App Garage-equipped INFINITI Q50 and Q60 cars, and support is available in English. Owners in China join through a WeChat group.</p></details>
 </div></section>
 

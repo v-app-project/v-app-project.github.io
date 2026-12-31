@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>V-APP Project</title>
-<meta name="description" content="用软件的力量，让你的爱车重回高科技。适用于日产 Skyline V37 与英菲尼迪 Q50、Q60 原厂车机的免费仪表应用。">
+<meta name="description" content="不止于 App Garage，车里和手机上都能用。适用于日产 Skyline V37 与英菲尼迪 Q50、Q60 原厂车机的免费仪表应用。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="V-APP Project">
 <meta property="og:title" content="V-APP Project">
-<meta property="og:description" content="用软件的力量，让你的爱车重回高科技。适用于日产 Skyline V37 与英菲尼迪 Q50、Q60 原厂车机的免费仪表应用。">
+<meta property="og:description" content="不止于 App Garage，车里和手机上都能用。适用于日产 Skyline V37 与英菲尼迪 Q50、Q60 原厂车机的免费仪表应用。">
 <meta property="og:url" content="https://v-app-project.github.io/zh.html">
 <meta property="og:image" content="https://v-app-project.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="V-APP Project">
-<meta name="twitter:description" content="用软件的力量，让你的爱车重回高科技。适用于日产 Skyline V37 与英菲尼迪 Q50、Q60 原厂车机的免费仪表应用。">
+<meta name="twitter:description" content="不止于 App Garage，车里和手机上都能用。适用于日产 Skyline V37 与英菲尼迪 Q50、Q60 原厂车机的免费仪表应用。">
 <meta name="twitter:image" content="https://v-app-project.github.io/img/og.png">
 <link rel="alternate" hreflang="ja" href="./">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -101,21 +101,57 @@ details p{color:var(--dim);margin:10px 0 0}
 .join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}@media(max-width:700px){.join{grid-template-columns:minmax(0,1fr)}}.join>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}.join b{display:block;font-size:18px;margin-bottom:6px}.join p{margin:0 0 14px;color:var(--dim);font-size:15px}.join code{font:600 20px Lexend,sans-serif;color:var(--glow);letter-spacing:.04em}
 .flags{margin-top:6px;font-size:14px;color:var(--dim)}
 .flead{font:600 clamp(22px,2.6vw,30px)/1.4 "Noto Sans JP",sans-serif;margin:0 0 8px}.ftag{font:500 13px Lexend,sans-serif;letter-spacing:.16em;color:var(--glow);margin:0 0 18px}.steps .st{display:inline-block;font-size:12px;font-weight:500;padding:1px 9px;border:1px solid var(--line);border-radius:99px;color:var(--glow);margin-left:8px;vertical-align:2px}.steps ul{margin:10px 0 0;padding-left:1.2em;color:var(--dim);font-size:15px}.steps h4{font-size:14px;margin:18px 0 0}
-h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;height:auto;margin-left:-14px}
+nav a{white-space:nowrap}@media(max-width:400px){nav .w{gap:12px}nav a{font-size:13px}}
+nav b img.wm{width:100px;height:auto;border-radius:0}
+.hero{padding:56px 0 0;background:var(--bg);overflow:hidden}
+.hero .w{position:relative;z-index:1;grid-template-columns:minmax(0,1fr) 334px;gap:56px;align-items:start;padding-bottom:max(48px,3.4vw)}
+.hero h1{font:400 clamp(34px,3.7vw,52px)/1.4 "Noto Sans JP",sans-serif;letter-spacing:0;color:var(--glow);margin:0 0 30px}
+.hero .txt{padding:36px 0 calc(17vw + 40px)}
+.hero .txt p{max-width:30em;margin:0 0 14px;font-size:17px}
+.hero .txt p.req{font-size:14px;max-width:none;margin:0 0 26px}
+.car{position:absolute;left:0;right:0;bottom:0;border-radius:0;-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}
+.phone{border:6px solid #262d45;border-radius:36px;overflow:hidden;background:#111;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.phone img{border-radius:0}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:32px}
+.apps figure{margin:0}.apps .phone{border-width:5px;border-radius:28px}.apps figcaption{margin-top:14px;font-size:17px}
+.attr{display:block;font-size:12px;color:var(--dim)}.attr a{color:inherit;text-decoration:none}
+.hero h1{text-wrap:balance}
+.incar{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}.incar p{margin:0;color:var(--dim)}.incar .cap{margin-top:10px}
+.steps.s5{grid-template-columns:repeat(6,minmax(0,1fr))}.steps.s5 div{grid-column:span 2}.steps.s5 div:nth-child(n+4){grid-column:span 3}
+@media(max-width:1000px){.steps.s5{grid-template-columns:repeat(2,minmax(0,1fr))}.steps.s5 div,.steps.s5 div:nth-child(n+4){grid-column:auto}.steps.s5 div:last-child{grid-column:1/-1}}
+@media(max-width:860px){.incar{grid-template-columns:minmax(0,1fr)}.apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}.apps .phone{border-width:4px;border-radius:22px}.apps figcaption{font-size:15px;margin-top:10px}
+.hero h1{font-size:min(8vw,44px)}.hero{padding-top:32px}.hero .w{grid-template-columns:minmax(0,1fr);gap:36px;padding-bottom:30vw}.hero .txt{padding:0}.hero h1{margin-bottom:20px}.hero .txt p{font-size:16px}.hero .phone{width:min(62vw,300px);margin:0 auto;border-width:5px;border-radius:30px}}
+@media(max-width:560px){.steps.s5{grid-template-columns:minmax(0,1fr)}.btn{padding:0 18px}}
 </style>
 </head>
 <body>
-<nav><div class="w"><b><img src="img/icon.png" alt="">V-APP</b><a class="o" href="#what">功能</a><a class="o" href="#start">开始使用</a><a class="o" href="#cars">支持车型</a><a class="o" href="#future">未来计划</a><a class="o" href="#faq">常见问题</a><a href="./" lang="ja">日本語</a><a href="en.html" lang="en">English</a><a href="#join">社区</a></div></nav>
+<nav><div class="w"><b><img class="wm" src="img/wordmark.svg" alt="V-APP" width="100" height="17"></b><a class="o" href="#what">功能</a><a class="o" href="#start">开始使用</a><a class="o" href="#cars">支持车型</a><a class="o" href="#future">未来计划</a><a class="o" href="#faq">常见问题</a><a href="./" lang="ja">日本語</a><a href="en.html" lang="en">English</a><a href="#join">社区</a></div></nav>
 
-<header class="hero"><div class="w">
-<div>
-<h1 class="logo"><img src="img/logo.svg" alt="V-APP RENAISSANCE × INFINITE POSSIBILITIES" width="340"></h1>
-<p class="lead">用软件的力量，<br>让你的爱车重回高科技。</p>
-<p>V-APP 是一款免费的仪表应用，可安装在支持 App Garage 的原厂车机上，主要面向日产 Skyline V37 与英菲尼迪 Q50、Q60。你可以从转速、功率、G 值、电池电量（SOC）等 15 种数据中选择 5 个来显示，打造属于你的仪表。无需 OBD-II 设备，使用 FAT32 格式的 USB-A U 盘即可安装。</p>
+<header class="hero"><picture><source media="(max-width:860px)" srcset="img/hero-car-phone.webp"><img class="car" src="img/hero-car-pc.webp" alt=""></picture><div class="w">
+<div class="txt">
+<h1>不止于 App Garage，<br>车里和手机上都能用</h1>
+<p>V-APP 现已支持 Android 手机。通过蓝牙与车辆连接后，可在手机上查看行驶中的仪表数值、行车记录和行驶路线地图，也可以通过应用参加社区排行榜。</p>
+<p class="req">需要 Android 8.0 或更高版本，以及车载 V-APP 0.2.0.0 或更高版本。</p>
 <a class="btn" href="#join">加入社区</a><a class="btn g" href="#support">支持我们</a>
 </div>
-<div><img class="shot" src="img/hero.png" alt="V-APP 仪表界面：增压、功率与扭矩"><p class="cap">Skyline 200GT-t（回放行车记录的演示）</p></div>
+<div class="phone"><img src="img/app-home-en.webp" alt="V-APP for Android 主页" width="1080" height="2430"></div>
 </div></header>
+
+<section id="android" class="b"><div class="w">
+<h2>V-APP for Android</h2>
+<div class="apps">
+<figure><div class="phone"><img src="img/app-home-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>主页</figcaption></figure>
+<figure><div class="phone"><img src="img/app-map-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>行驶路线地图<small class="attr"><a href="https://www.mapbox.com/about/maps/">© Mapbox</a> <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a></small></figcaption></figure>
+<figure><div class="phone"><img src="img/app-fuel-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>加油记录</figcaption></figure>
+<figure><div class="phone"><img src="img/app-ranking-en.webp" alt="" width="1080" height="2430" loading="lazy"></div><figcaption>社区排行榜</figcaption></figure>
+</div>
+</div></section>
+
+<section id="incar"><div class="w incar">
+<div><h2>车载 V-APP</h2>
+<p>V-APP 是一款免费的仪表应用，可安装在支持 App Garage 的原厂车机上，主要面向日产 Skyline V37 与英菲尼迪 Q50、Q60。你可以从转速、功率、G 值、电池电量（SOC）等 15 种数据中选择 5 个来显示，打造属于你的仪表。无需 OBD-II 设备，使用 FAT32 格式的 USB-A U 盘即可安装。</p></div>
+<div><img class="shot" src="img/hero.png" alt="V-APP 仪表界面：增压、功率与扭矩"><p class="cap">Skyline 200GT-t（回放行车记录的演示）</p></div>
+</div></section>
 
 <section id="what" class="b"><div class="w">
 <h2>功能</h2>
@@ -136,13 +172,14 @@ h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;heig
 <section id="start" class="b"><div class="w">
 <h2>开始使用</h2>
 <p class="flead">上手，很简单。</p><p class="sub">本应用在支持者的支持下免费发布。下载与支持在 V-APP Project 社区（Discord・微信）进行。</p>
-<div class="steps s4">
+<div class="steps s5">
 <div><i>1</i><b>找到 App Garage</b><p>原厂车机下屏有 App Garage 吗？支持车型举例：Skyline、Q50、Q60、Q70、QX50 等（因年款和配置而异，目前已验证 Skyline、Q50、Q60）。找到了吗？恭喜，你可以使用 V-APP 了 🎉</p></div>
 <div><i>2</i><b>加入社区</b><p>加入 V-APP Project 的微信群或 Discord，获取最新版本。微信面向中文用户，Discord 提供日语和英语支持。</p></div>
-<div><i>3</i><b>装进车里</b><p>将应用复制到 U 盘，通过 App Garage 原厂的 USB 安装功能进行安装。详细步骤会在社区中说明。</p></div>
-<div><i>4</i><b>开起来，分享出去</b><p>本项目的初衷，是通过这款应用让你的用车生活更丰富。欢迎积极分享行车记录，参加社区排行榜（实际油耗、行驶里程等，更多项目即将推出！）。你分享的数据将用于今后的新功能和改进。</p></div>
+<div><i>3</i><b>装进手机（Android）</b><p>从<a href="https://github.com/Hajime-37/v-app-project/releases/tag/android-0.1.0">下载页面</a>下载 APK 并打开。如果提示“允许来自此来源的应用”，请允许后安装。请先通过蓝牙将手机与车辆配对。</p></div>
+<div><i>4</i><b>装进车里</b><p>将应用复制到 U 盘，通过 App Garage 原厂的 USB 安装功能进行安装。详细步骤会在社区中说明。</p></div>
+<div><i>5</i><b>开起来，分享出去</b><p>本项目的初衷，是通过这款应用让你的用车生活更丰富。欢迎积极分享行车记录，参加社区排行榜（实际油耗、行驶里程等，更多项目即将推出！）。你分享的数据将用于今后的新功能和改进。</p></div>
 </div>
-<p class="upd">※ 本应用不会收集位置信息等个人信息，也没有远程控制车辆的功能，请放心使用。</p>
+<p class="upd">※ 只有在您允许后，行驶路线才会保存，并且只保存在车内和您选择的一部手机中。本应用没有远程控制车辆的功能，请放心使用。</p>
 <div class="join" id="join">
 <div><b>微信</b><p>面向中文用户的群。请添加下面的微信号并发消息联系，我们会邀请你入群。</p><p>微信号：<code>Daifuku_Ram</code></p></div>
 <div><b>Discord</b><p>提供日语和英语支持。最新版本下载、安装方法、记录分享和排行榜都在这里。</p><a class="btn" href="https://discord.gg/brqRexhcGv">加入 Discord</a></div>
@@ -187,7 +224,7 @@ h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;heig
 <p class="sub">我们将重新激活连接车辆、互联网与您的功能，并提供多样的服务与应用。汇聚大家的力量，让您的每一天更有趣、更多彩。</p>
 <div class="steps">
 <div><img src="img/opencarwings.png" alt="OpenCARWINGS" style="width:180px;border-radius:0;margin:4px 0 14px"><b>OpenCARWINGS<span class="st">开发中</span></b><p>将已停止服务的原厂联网功能 CARWINGS 与爱好者运营的 OpenCARWINGS 连接，重现内容推送到导航的体验。</p><ul><li>面向 V-APP 支持车型的内容推送</li><li>与手机应用联动</li></ul><p style="margin-top:10px"><a href="https://opencarwings.viaaq.eu/">关于 OpenCARWINGS</a></p></div>
-<div><b>V-APP for Android / iOS<span class="st">开发中</span></b><p>随时随地，回顾您的用车生活。</p><h4>与车载 V-APP 联动</h4><ul><li>显示车辆信号</li><li>行车记录</li><li>自动加油检测</li></ul><p style="margin-top:8px">iOS 通过 USB、Android 通过蓝牙与车辆连接。</p><h4>原创内容</h4><ul><li>排行榜</li><li>车队同行</li><li>每周任务</li><li>更多内容陆续推出</li></ul><p style="margin-top:8px">今后还将扩展到 V-APP 支持车型以外的车辆。</p></div>
+<div><b>V-APP for iOS<span class="st">开发中</span></b><p>随时随地，回顾您的用车生活。</p><h4>与车载 V-APP 联动</h4><ul><li>显示车辆信号</li><li>行车记录</li><li>自动加油检测</li></ul><p style="margin-top:8px">iOS 通过 USB 与车辆连接。</p><h4>原创内容</h4><ul><li>车队同行</li><li>每周任务</li><li>更多内容陆续推出</li></ul><p style="margin-top:8px">今后还将扩展到 V-APP 支持车型以外的车辆。</p></div>
 <div><b>Android Auto 套件<span class="st">研究中</span></b><p>无需拆卸内饰，即可在原厂导航上显示 Android Auto 的小型套件。</p></div>
 </div>
 </div></section>
@@ -197,7 +234,7 @@ h1.logo{margin:0 0 22px;line-height:0}h1.logo img{width:340px;max-width:80%;heig
 <details><summary>需要付费吗？</summary><p>不需要。仪表和记录功能都是免费的。开发由自愿打赏的支持者们支撑。</p></details>
 <details><summary>会对车辆造成影响吗？</summary><p>公开版只读取车辆本身发出的信号进行显示和记录，不会修改车辆的设置或程序。</p></details>
 <details><summary>显示的数值准确吗？</summary><p>车辆发送的数值会原样显示。增压等通过计算得出的数值会标注“EST”，与实测值区分。</p></details>
-<details><summary>会记录位置信息吗？</summary><p>不会。车载版的记录中不包含位置信息。</p></details>
+<details><summary>会记录位置信息吗？</summary><p>只有在您允许后才会记录，并且只保存在车内和您选择的一部手机中。导出到 U 盘的记录和发送到排行榜的数据都不包含位置信息。</p></details>
 <details><summary>在中国可以使用吗？</summary><p>可以。已在中国的 Q50 2.0t 和 3.7 实车上确认运行。中国用户请通过微信群参与。</p></details>
 </div></section>
 
